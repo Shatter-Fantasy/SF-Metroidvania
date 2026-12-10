@@ -2,7 +2,7 @@ using Unity.Cinemachine;
 using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 
-namespace SF.CameraModule
+namespace SF
 {
     using SF.RoomModule;
     using SF.SpawnModule;
