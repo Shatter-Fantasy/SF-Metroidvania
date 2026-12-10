@@ -3,11 +3,11 @@ using System.Collections.Generic;
 using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 
-namespace SF.Managers
+namespace SF
 {
     using SF.SaveModule;
     using SF.DialogueModule;
-    using SF.Settings;
+
 	/// <summary>
 	/// The current state that is controlling the games input and actions. 
 	/// </summary>

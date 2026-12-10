@@ -9,7 +9,6 @@ namespace SF.RoomModule
 {
     using SF.CameraModule;
     using SF.Characters.Controllers;
-    using SF.Managers;
     using SF.U2D.Physics;
     
     public class RoomController : MonoBehaviour, 

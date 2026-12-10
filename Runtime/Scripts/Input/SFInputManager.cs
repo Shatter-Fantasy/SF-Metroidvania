@@ -4,7 +4,6 @@ using UnityEngine.InputSystem;
 namespace SF.InputModule
 {
 	using SF.AbilityModule;
-	using SF.Managers;
 
 	[AutoStaticsCleanup]
     public partial class SFInputManager : ManagerBaseStaticCleanUp<SFInputManager>

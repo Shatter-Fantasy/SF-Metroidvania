@@ -1,10 +1,9 @@
-using SF.Weapons;
 using UnityEngine;
 
 namespace SF.Characters.Controllers
 {
-    using Managers;
-    using U2D.Physics;
+    using SF.Weapons;
+    using SF.U2D.Physics;
     /// <summary>
     /// A physics controller for the playable character that help implement gravity, slope mechanics, collision for platforms,
     /// and updates the <see cref="MovementState"/>.

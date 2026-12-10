@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using Unity.Properties;
 using UnityEngine;
 
-namespace SF.Settings
+namespace SF
 {
     /// <summary>
     /// The data object for game play settings that can be changed by the players.

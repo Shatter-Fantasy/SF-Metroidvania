@@ -5,7 +5,7 @@ using UnityEngine;
 namespace SF.AbilityModule
 {
     using SF.Characters.Controllers;
-    using U2D.Physics;
+    using SF.U2D.Physics;
     
     /// <summary>
     /// This is the <see cref="PlayerController"/> specific controller for abilities that only players use.

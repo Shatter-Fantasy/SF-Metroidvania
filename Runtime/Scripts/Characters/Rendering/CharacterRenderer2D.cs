@@ -4,9 +4,8 @@ using UnityEngine;
 
 namespace SF.Characters
 {
-	using Managers;
-	using U2D.Physics;
-	using Weapons;
+	using SF.U2D.Physics;
+	using SF.Weapons;
 	
 	/// <summary>
 	/// Controls the character rendering for Sprites. This includes automatic animator set up and

@@ -2,10 +2,10 @@ using System;
 using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 
-namespace SF.Managers
+namespace SF
 {
     using SF.RoomModule;
-    using SaveModule;
+    using SF.SaveModule;
     public enum GameLoadingMode
     {
         NewGame, LoadGame, Continue

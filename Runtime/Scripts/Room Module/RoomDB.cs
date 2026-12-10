@@ -1,14 +1,10 @@
-using System;
-using System.Collections;
 using System.Collections.Generic;
-using SF.RoomModule.RegionModule;
 using UnityEngine;
 
 namespace SF.RoomModule
 {
-    using LevelModule;
-    using DataModule;
-    using static Managers.GameDefaultExecutionOrders;
+    using SF.DataModule;
+    using static GameDefaultExecutionOrders;
     
     [DefaultExecutionOrder(DatabaseExecutionOrder)]
     [CreateAssetMenu(fileName = "Room DB", menuName = "SF/Data/Rooms/Room Database")]

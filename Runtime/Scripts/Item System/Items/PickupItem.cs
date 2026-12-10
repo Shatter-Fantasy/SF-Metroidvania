@@ -3,10 +3,9 @@ using Unity.U2D.Physics;
 
 namespace SF.ItemModule
 {
-    using Characters.Controllers;
-    using Interactables;
-    using Managers;
-    using U2D.Physics;
+    using SF.Characters.Controllers;
+    using SF.Interactables;
+    using SF.U2D.Physics;
     public class PickupItem : MonoBehaviour, 
         IInteractable<PlayerController>, 
         ITriggerShapeBegin2DCallback

@@ -2,8 +2,8 @@ using UnityEngine;
 
 namespace SF.RoomModule.RegionModule
 {
-    using DataModule;
-    using static Managers.GameDefaultExecutionOrders;
+    using SF.DataModule;
+    using static GameDefaultExecutionOrders;
     
     [DefaultExecutionOrder(DatabaseExecutionOrder)]
     [CreateAssetMenu(fileName = "RegionDatabase", menuName = "SF/Regions/Region Database")]
