@@ -3,8 +3,7 @@ using UnityEngine.InputSystem;
 
 namespace SF.AbilityModule.Characters
 {
-    using InputModule;
-    using AudioModule;
+    using SF.InputModule;
     public class JumpAbility : AbilityCore, IInputAbility
     {
         [Header("Jumping Physics")]

@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace SF.AudioModule
+namespace SF
 {
     /// <summary>
     /// A set of extension and helper methods for audio related stuff like converting float volumes to their decibal values that can be used in Unity's AudioMixers.

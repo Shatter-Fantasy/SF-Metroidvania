@@ -3,7 +3,7 @@ using UnityEngine.InputSystem;
 
 namespace SF.AbilityModule.Characters
 {
-    using InputModule;
+    using SF.InputModule;
     
     public class CrouchAbility : AbilityCore, IInputAbility
     {

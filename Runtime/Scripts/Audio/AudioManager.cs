@@ -1,9 +1,7 @@
 using UnityEngine;
 
-namespace SF.AudioModule
+namespace SF
 {
-    using SF;
-    
     /// <summary>
     /// Manager that controls the in scene audio sources and contains utility methods to control the audio channels.
     /// </summary>

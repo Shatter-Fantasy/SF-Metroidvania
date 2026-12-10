@@ -1,14 +1,12 @@
 using UnityEngine.InputSystem;
 
-
 namespace SF.AbilityModule
 {
-    using InputModule;
-    using Weapons;
+    using SF.InputModule;
+    using SF.Weapons;
     
     public class UseWeaponAbility : AbilityCore, IInputAbility
     {
-
         [UnityEngine.SerializeField] private WeaponBase _weaponBase;
         
         protected override void OnInitialize()

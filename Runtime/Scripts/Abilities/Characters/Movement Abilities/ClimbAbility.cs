@@ -3,8 +3,8 @@ using UnityEngine.InputSystem;
 
 namespace SF.AbilityModule.Characters
 {
-    using InputModule;
-    using U2D.Physics;
+    using SF.InputModule;
+    using SF.U2D.Physics;
     
     public class ClimbAbility : AbilityCore, IInputAbility
     {

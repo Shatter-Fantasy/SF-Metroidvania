@@ -3,8 +3,8 @@ using UnityEngine.InputSystem;
 
 namespace SF.AbilityModule.Characters
 {
-    using InputModule;
-    using U2D.Physics;
+    using SF.InputModule;
+    using SF.U2D.Physics;
     
     /// <summary>
     /// Grants the ability for a player to Glide with a set input command.
