@@ -97,7 +97,7 @@ namespace SFEditor.U2D.Physics
             if(_targetShapeChanged)
                 _shapeComponent.UpdateShape();
             
-            _world.SetElementDepth3D(shapeOrigin);
+            _world.SetDrawDepth3D(shapeOrigin);
             _world.DrawCircle(PhysicsMath.ToPosition2D(shapeOrigin,_transformPlane), geometry.radius, Color.green);
         }
 

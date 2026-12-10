@@ -123,7 +123,7 @@ namespace SF.U2D.Physics
 
                 tileSprite = _tilesInBlock[i].sprite;
                 
-                var physicsShapeCount = tileSprite.GetPhysicsShapeCount();
+                var physicsShapeCount = tileSprite.GetPhysicsOutlineCount();
                 if (physicsShapeCount == 0)
                     return;
                 
@@ -131,7 +131,7 @@ namespace SF.U2D.Physics
                 for (var j = 0; j < physicsShapeCount; ++j)
                 {
                     // Get the physics shape.
-                    if (tileSprite.GetPhysicsShape(j, _physicsShapeVertex) > 0)
+                    if (tileSprite.GetPhysicsOutline(j, _physicsShapeVertex) > 0)
                     {
                         // TODO: The below really should be moved into a IJob struct for calculating the vertex path position to speed up.
                         //  We should calculate the final position of the vertexes in a job because when loading a bigger tilemap room we could have hundreds of tiles

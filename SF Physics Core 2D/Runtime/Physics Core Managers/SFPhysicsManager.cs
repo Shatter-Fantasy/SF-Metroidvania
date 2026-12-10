@@ -34,6 +34,12 @@ namespace SF.U2D.Physics
         public const int ProjectilesLayer = 18;
         public const int HitboxesLayer = 19;
 #endregion
-      
+
+#region Physics Default Script Execution Orders
+        public const int PhysicsWorld = -1000;
+        public const int PhysicsBody = PhysicsWorld + 1;
+        public const int PhysicsShape = PhysicsBody + 1;
+        public const int PhysicsJoint = PhysicsBody + 1;
+#endregion
     }
 }

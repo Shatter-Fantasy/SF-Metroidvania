@@ -91,8 +91,22 @@ namespace SF.U2D.Physics
             }
         }
 
+        // TODO: Honestly we could remove this and just use the PhysicsBody.GetShapes instead.
         [NonSerialized] public NativeList<PhysicsShape> ShapesInComposite;
-        
+
+        public static int GetShapes(SFShapeComponent shapeComponent, out NativeArray<PhysicsShape> shapes)
+        {
+            ref PhysicsBody sfBody = ref shapeComponent.Body;
+            if (!shapeComponent._body.isValid)
+            {
+                shapes = new NativeArray<PhysicsShape>(0, Allocator.None);
+                return 0;
+            }
+
+            shapes = shapeComponent.Body.GetShapes(Allocator.Temp);
+            return shapes.Length;
+        }
+
         /// <summary>
         /// The definition for the <see cref="Shape"/> for the <see cref="SFShapeComponent"/>.
         /// </summary>
@@ -122,6 +136,8 @@ namespace SF.U2D.Physics
             }
         }
 
+
+        public ref PhysicsBody _body => ref Body;
         [NonSerialized] public PhysicsBody Body;
         public PhysicsBodyDefinition BodyDefinition = PhysicsBodyDefinition.defaultDefinition;
 
