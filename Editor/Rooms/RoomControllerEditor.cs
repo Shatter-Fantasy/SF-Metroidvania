@@ -1,17 +1,14 @@
 using SF.RoomModule;
 
 using UnityEditor;
-using UnityEditor.Tilemaps;
-using UnityEditor.UIElements;
-
-using UnityEngine;
-using UnityEngine.UIElements;
 
 namespace SFEditor.Rooms
 {
     [CustomEditor(typeof(RoomController), true)]
     public class RoomControllerEditor : Editor
     {
+
+
         /*
         /// <summary>
         /// Is the RoomController component on the same gameobject as a grid component for things like Tilemaps or custom grid layouts.
