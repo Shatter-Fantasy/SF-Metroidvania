@@ -1,17 +1,15 @@
-using SFEditor.UIElements.Utilities;
-
 using UnityEditor;
-
 using UnityEngine;
 using UnityEngine.UIElements;
-
-using SF.Characters.Data;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEditor.UIElements;
 
 namespace SFEditor.Characters.Data
 {
+    using SF.Characters;
+    using SFEditor.UIElements.Utilities;
+
     [UxmlElement]
     public partial class CharacterTab : DataView<CharacterDTO>
     {

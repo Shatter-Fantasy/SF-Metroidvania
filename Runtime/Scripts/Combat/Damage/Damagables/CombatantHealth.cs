@@ -1,6 +1,6 @@
 namespace SF.SpawnModule
 {
-    using SF.Characters.Data;
+    using SF.Characters;
     using SF.StatModule;
     using SF.StateMachine;
 

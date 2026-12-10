@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace SF.Characters.Data
+namespace SF.Characters
 {
     /// <summary>
     /// Contains the data of the character used for databases, spawning, and more.

@@ -7,7 +7,7 @@ using UnityEngine.UIElements;
 
 namespace SFEditor.Data
 {
-    using SF.Characters.Data;
+    using SF.Characters;
     using SF.DataModule;
     using SF.ItemModule;
     using SF.UIElements.Utilities;

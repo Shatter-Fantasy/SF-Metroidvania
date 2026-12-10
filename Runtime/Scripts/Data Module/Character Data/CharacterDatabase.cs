@@ -1,9 +1,9 @@
 using UnityEngine;
 
-namespace SF.Characters.Data
+namespace SF.Characters
 {
-    using DataModule;
-    using StatModule;
+    using SF.DataModule;
+    using SF.StatModule;
     
     [CreateAssetMenu(fileName = "Character Database", menuName = "SF/Data/Character Editor Database")]
     public class CharacterDatabase : SFAssetDatabase<CharacterDTO>

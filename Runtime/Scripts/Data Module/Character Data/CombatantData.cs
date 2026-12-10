@@ -1,9 +1,9 @@
 using UnityEngine;
 
-namespace SF.Characters.Data
+namespace SF.Characters
 {
-    using LootModule;
-    using StatModule;
+    using SF.LootModule;
+    using SF.StatModule;
     public class CombatantData : CharacterData
     {
         public LootTableData EnemyLootTable;

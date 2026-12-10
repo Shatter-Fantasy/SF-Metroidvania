@@ -6,8 +6,8 @@ using UnityEditor;
 
 namespace SF.SpawnModule
 {
-    using Characters.Data;
-    using StatModule;
+    using SF.Characters;
+    using SF.StatModule;
     
     public class CharacterSpawner : MonoBehaviour
     {

@@ -1,10 +1,10 @@
 using UnityEngine;
 
-namespace SF.Characters.Data
+namespace SF.Characters
 {
-    using DataModule;
-    using LootModule;
-    using StatModule;
+    using SF.DataModule;
+    using SF.LootModule;
+    using SF.StatModule;
 
 
     [CreateAssetMenu(fileName = "New Character Data", menuName = "SF/Data/Character Data")]

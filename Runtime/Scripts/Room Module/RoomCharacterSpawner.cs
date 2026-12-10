@@ -6,9 +6,9 @@ using UnityEngine;
 
 namespace SF.SpawnModule
 {
-    using Characters.Data;
-    using RoomModule;
-    using StatModule;
+    using SF.Characters;
+    using SF.RoomModule;
+    using SF.StatModule;
     [System.Serializable]
     public struct SpawnSet
     {
