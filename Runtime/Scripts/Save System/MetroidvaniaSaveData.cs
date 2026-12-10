@@ -1,8 +1,8 @@
 namespace SF.SaveModule
 {
-    using ItemModule;
-    using SpawnModule;
-    using StatModule;
+    using SF.DamageModule;
+    using SF.ItemModule;
+    using SF.StatModule;
 
     [System.Serializable]
     public class MetroidvaniaSaveData : SaveDataBlock

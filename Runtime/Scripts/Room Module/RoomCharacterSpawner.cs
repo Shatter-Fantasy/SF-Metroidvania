@@ -7,6 +7,7 @@ using UnityEngine;
 namespace SF.SpawnModule
 {
     using SF.Characters;
+    using SF.DamageModule;
     using SF.RoomModule;
     using SF.StatModule;
     [System.Serializable]

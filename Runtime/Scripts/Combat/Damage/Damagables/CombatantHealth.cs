@@ -1,4 +1,4 @@
-namespace SF.SpawnModule
+namespace SF.DamageModule
 {
     using SF.Characters;
     using SF.StatModule;

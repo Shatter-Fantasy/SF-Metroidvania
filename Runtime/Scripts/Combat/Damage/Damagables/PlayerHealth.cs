@@ -1,14 +1,14 @@
 using SF.SaveModule;
 
-namespace SF.SpawnModule
+namespace SF.DamageModule
 {
+    using SF.SpawnModule;
     public class PlayerHealth : CharacterHealth
     {
 
         protected override void Kill()
         {
             base.Kill();
-            
             SpawnSystem.RespawnPlayer();
         }
 

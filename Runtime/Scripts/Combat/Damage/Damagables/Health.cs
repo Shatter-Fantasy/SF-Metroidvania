@@ -2,9 +2,8 @@ using System;
 using UnityEngine;
 using Unity.Properties;
 
-namespace SF.SpawnModule
+namespace SF.DamageModule
 {
-    using SF.DamageModule;
     /// <summary>
     /// Adds a health system to anything. 
     /// This does not need to be on a character. You can add this to a crate or anything that wants to be damaged. There are checks in do stuff for character specific objects if you want to.

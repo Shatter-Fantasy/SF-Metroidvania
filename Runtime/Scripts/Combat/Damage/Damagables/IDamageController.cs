@@ -1,6 +1,5 @@
 namespace SF.DamageModule
 {
-    
     // DON"T REMOVE. This is just not implemented fully yet in the Health.cs
     
     /// <summary>

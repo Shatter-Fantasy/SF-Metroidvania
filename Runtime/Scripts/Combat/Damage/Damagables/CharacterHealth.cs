@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace SF.SpawnModule
+namespace SF.DamageModule
 {
     using SF.Characters;
     using SF.U2D.Physics;

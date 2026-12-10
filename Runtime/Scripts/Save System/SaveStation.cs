@@ -2,11 +2,11 @@ using UnityEngine;
 
 namespace SF.SaveModule
 {
-    using Characters.Controllers;
-    using Interactables;
-    using RoomModule;
-    using SpawnModule;
-    using StatModule;
+    using SF.Characters.Controllers;
+    using SF.Interactables;
+    using SF.RoomModule;
+    using SF.DamageModule;
+    using SF.StatModule;
     
     /// <summary>
     /// A <see cref="SavePoint"/> that requires being interacted with to use.
