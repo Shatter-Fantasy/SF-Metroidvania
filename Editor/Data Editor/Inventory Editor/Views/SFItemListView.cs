@@ -31,8 +31,7 @@ namespace SFEditor.Inventory.Data
                     action =>
                     {
                         var assetDTO = ItemDTO.CreateInstance(typeof(ItemDTO).FullName) as ItemDTO;
-                        assetDTO.Name = "New Data Entry" + assetDTO.ID;
-                        assetDTO.name = assetDTO.Name;
+                        assetDTO.name = "New Data Entry" + assetDTO.ID;
                         // We don't do Count - 1 because we haven't added this to the list datbase yet.
                         assetDTO.ID = value.DataEntries.Count; 
                         AssetDatabase.CreateAsset(assetDTO, $"{_dataFilePath}{assetDTO.name}.asset");
@@ -45,8 +44,7 @@ namespace SFEditor.Inventory.Data
                     action =>
                     {
                         var assetDTO = ScriptableObject.CreateInstance(typeof(WeaponDTO).FullName) as WeaponDTO;
-                        assetDTO.Name = "New Weapon" + assetDTO.ID;
-                        assetDTO.name = assetDTO.Name;
+                        assetDTO.name = "New Weapon" + assetDTO.ID;
                         // We don't do Count - 1 because we haven't added this to the list database yet.
                         assetDTO.ID = value.DataEntries.Count; 
                         AssetDatabase.CreateAsset(assetDTO, $"{WeaponFilePath}{assetDTO.name}.asset");
@@ -59,8 +57,7 @@ namespace SFEditor.Inventory.Data
                     action =>
                     {
                         var assetDTO = ScriptableObject.CreateInstance(typeof(EquipmentDTO).FullName) as EquipmentDTO;
-                        assetDTO.Name = "New Equipment Entry" + assetDTO.ID;
-                        assetDTO.name = assetDTO.Name;
+                        assetDTO.name = "New Equipment Entry" + assetDTO.ID;
                         // We don't do Count - 1 because we haven't added this to the list database yet.
                         assetDTO.ID = value.DataEntries.Count; 
                         AssetDatabase.CreateAsset(assetDTO, $"{EquipmentFilePath}{assetDTO.name}.asset");

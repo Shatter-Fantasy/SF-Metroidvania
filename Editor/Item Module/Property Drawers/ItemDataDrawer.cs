@@ -51,12 +51,12 @@ namespace SFEditor.ItemModule
                 _property.serializedObject.Update();
             }
             
-            return dataEntry != null ? dataEntry.Name : "None";
+            return dataEntry != null ? dataEntry.name : "None";
         }
 
         private string OnListItem(ItemDTO dataEntry)
         {
-            return dataEntry.Name;
+            return dataEntry.name;
         }
     }
     

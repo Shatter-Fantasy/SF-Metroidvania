@@ -67,7 +67,7 @@ namespace SFEditor.Data
 
         protected virtual void BindItem(Label ve, int listIndex)
         {
-            ve.text = value.DataEntries[listIndex].Name;
+            ve.text = value.DataEntries[listIndex].name;
         }
 
         protected virtual VisualElement MakeItem()
@@ -121,8 +121,7 @@ namespace SFEditor.Data
                     action =>
                     {
                         var assetDTO = DTOAssetBase.CreateInstance(typeof(U).FullName) as U;
-                        assetDTO.Name = "New Data Entry" + assetDTO.ID;
-                        assetDTO.name = assetDTO.Name;
+                        assetDTO.name = "New Data Entry" + assetDTO.ID;
                         // We don't do Count - 1 because we haven't added this to the list datbase yet.
                         assetDTO.ID = value.DataEntries.Count; 
                         AssetDatabase.CreateAsset(assetDTO, $"{_dataFilePath}{assetDTO.name}.asset");
