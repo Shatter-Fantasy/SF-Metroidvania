@@ -22,7 +22,10 @@ namespace SF.U2D.Physics
         {
             if (MinAllowedSize > CircleGeometry.radius)
                 CircleGeometry.radius = MinAllowedSize;
-            
+
+            if (ShapeAreaDefinition != null)
+                ShapeDefinition = ShapeAreaDefinition.value;
+
             _shape = Body.CreateShape(CircleGeometry, ShapeDefinition);
         }
 

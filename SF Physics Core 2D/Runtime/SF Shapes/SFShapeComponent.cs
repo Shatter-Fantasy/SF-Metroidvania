@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using Unity.Burst;
 using Unity.Collections;
 using Unity.U2D.Physics;
+using Unity.U2D.Physics.Assets;
 using UnityEngine;
 
 #if  UNITY_EDITOR
@@ -107,6 +108,7 @@ namespace SF.U2D.Physics
             return shapes.Length;
         }
 
+        public PhysicsAreaDefinition ShapeAreaDefinition;
         /// <summary>
         /// The definition for the <see cref="Shape"/> for the <see cref="SFShapeComponent"/>.
         /// </summary>
@@ -115,7 +117,7 @@ namespace SF.U2D.Physics
         /// set in the LowLevelPhysics settings asset in the project settings.
         /// </remarks>
         public PhysicsShapeDefinition ShapeDefinition = PhysicsShapeDefinition.defaultDefinition;
-        
+
         /// <summary>
         /// The generic proxy data container for the <see cref="Shape"/>
         /// Used to allow support for all types of shapes and geometry when
@@ -135,7 +137,6 @@ namespace SF.U2D.Physics
                 return new PhysicsShape.ShapeProxy();
             }
         }
-
 
         public ref PhysicsBody _body => ref Body;
         [NonSerialized] public PhysicsBody Body;

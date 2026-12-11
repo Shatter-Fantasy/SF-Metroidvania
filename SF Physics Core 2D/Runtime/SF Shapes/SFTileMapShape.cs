@@ -161,6 +161,9 @@ namespace SF.U2D.Physics
             
             if (polygons.Length == 0)
                 return;
+
+            if (ShapeAreaDefinition != null)
+                ShapeDefinition = ShapeAreaDefinition.value;
             
             using var shapes = Body.CreateShapeBatch(polygons, ShapeDefinition);
             

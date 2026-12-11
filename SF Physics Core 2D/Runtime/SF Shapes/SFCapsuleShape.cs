@@ -31,7 +31,10 @@ namespace SF.U2D.Physics
         {
             if (MinAllowedSize > Radius)
                 Radius = MinAllowedSize;
-            
+
+            if (ShapeAreaDefinition != null)
+                ShapeDefinition = ShapeAreaDefinition.value;
+
             _shape = Body.CreateShape(CapsuleGeometry.Create(StartingPoint,EndingPoint,Radius), ShapeDefinition);
         }
     }

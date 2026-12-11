@@ -48,6 +48,10 @@ namespace SF.U2D.Physics
             PhysicsTransform physicsTransform = PhysicsTransform.identity;
             physicsTransform.position += Offset;
             var geometry = PolygonGeometry.Transform(physicsTransform);
+
+            if (ShapeAreaDefinition != null)
+                ShapeDefinition = ShapeAreaDefinition.value;
+
             _shape                    =  Body.CreateShape(geometry, ShapeDefinition);
            
         }
@@ -63,4 +67,3 @@ namespace SF.U2D.Physics
         }
     }
 }
-
