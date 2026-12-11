@@ -5,8 +5,8 @@ using UnityEngine;
 
 namespace SF.DialogueModule
 {
-    using DataModule;
-    using DialogueModule.Nodes;
+    using SF.DataModule;
+    using SF.DialogueModule.Nodes;
     using SF.Graphs.Nodes;
 
     /// <summary>
@@ -16,12 +16,6 @@ namespace SF.DialogueModule
     /// <remarks>Note this asset is created via the Dialogue Graph Importer and never should be manually created by a user.</remarks>
     public class DialogueConversation : DTOAssetBase
     {
-        /// <summary>
-        /// The unique identifier for a <see cref="DialogueConversation"/>.
-        /// </summary>
-        [Obsolete("Use the GraphID instead.")]
-        public int GUID;
-
         /// <summary>
         /// The id of the graph linked to this conversation asset.
         /// </summary>

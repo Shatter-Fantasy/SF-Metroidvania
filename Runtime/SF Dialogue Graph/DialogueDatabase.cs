@@ -16,14 +16,6 @@ namespace SF.DialogueModule
             return conversation != null;
         }
 
-        [Obsolete("Use the GetConversation with Hash128 graphID as an overload instead.")]
-        public bool GetConversation(int guid, out DialogueConversation conversation)
-        {
-            conversation = DataEntries.Find(x => x.GUID == guid);
-
-            return conversation != null;
-        }
-
         public override void AddData(DialogueConversation dataEntry)
         {
             base.AddData(dataEntry);

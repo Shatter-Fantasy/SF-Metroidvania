@@ -6,8 +6,8 @@ using UnityEngine;
 namespace SF.Graphs.Editor
 {
     using SF.DialogueModule;
-    using Dialogue.Graphs.Editor;
-    using Nodes.Editor;
+    using SF.Dialogue.Graphs.Editor;
+    using SF.Graphs.Nodes.Editor;
 
     [ScriptedImporter(1, DialogueGraph.AssetExtension)]
     public class DialogueGraphImporter : ScriptedImporter
