@@ -1,9 +1,3 @@
-> [!WARNING]
-> Unity 6.4 and 6.5 has a set of Native Crashes that are part of the Engine related to the Tilemap updates. These are not caused by the the package.
-> Use Unity 6.4 patch 4 or 6.5 beta 5 at least to avoid these crashes. I am helping Unity Technologies with them and we got all, but one fixed involving update to SRP batcher.
-> Link to our public forum posts for people to stay updated on the crashes.
-> https://discussions.unity.com/t/tilemap-crashes-and-rendering-bugs-in-unity-6-4-6-5-and-6-6-collection-post/1715496/14
-
 ## Summary 
 This is the Shatter Fantasy Metroidvania Unity package that can be used to create any game needing Metroidvania like controls. 
 It is using Unity's Physics Core 2D that was added in Unity 6.5, (originally Low Lvel Physics 2D introduced in 6.3) creating a minimum required version for Unity 6.5 editors.
